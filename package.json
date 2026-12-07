@@ -1,7 +1,7 @@
 {
   "name": "tui-ts-lab",
   "private": true,
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "workspaces": [
     "apps/*"
   ],
@@ -13,8 +13,8 @@
     "lint:fix": "oxlint --deny-warnings . --fix"
   },
   "devDependencies": {
-    "oxfmt": "0.74.0",
-    "oxlint": "1.89.0",
-    "oxlint-tsgolint": "7.0.2005"
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009"
   }
 }
