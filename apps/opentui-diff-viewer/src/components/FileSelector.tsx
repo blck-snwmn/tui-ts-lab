@@ -5,7 +5,14 @@ interface FileSelectorProps {
 
 export function FileSelector({ files, selectedIndex }: FileSelectorProps) {
   return (
-    <box borderStyle="single" borderColor="cyan" padding={1} flexDirection="row" gap={1} flexShrink={0}>
+    <box
+      borderStyle="single"
+      borderColor="cyan"
+      padding={1}
+      flexDirection="row"
+      gap={1}
+      flexShrink={0}
+    >
       <text>Files:</text>
       {files.map((file, index) => (
         <box key={file} flexDirection="row">
