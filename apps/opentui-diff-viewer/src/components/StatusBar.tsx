@@ -5,7 +5,7 @@ interface StatusBarProps {
 
 export function StatusBar({ viewMode, filename }: StatusBarProps) {
   return (
-    <box borderStyle="single" borderColor="green" padding={1} flexDirection="row" gap={1}>
+    <box borderStyle="single" borderColor="green" padding={1} flexDirection="row" gap={1} flexShrink={0}>
       <text fg="yellow">{filename}</text>
       <text fg="gray">|</text>
       <text>Mode:</text>
